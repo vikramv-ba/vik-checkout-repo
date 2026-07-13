@@ -1,0 +1,12 @@
+{
+  "name": "confluence-knowledge-agent",
+  "displayName": "Confluence Knowledge Agent",
+  "description": "Cursor agent plugin that reads from and updates Confluence pages via the Atlassian MCP server.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Confluence Knowledge Agent"
+  },
+  "keywords": ["confluence", "knowledge", "agent", "documentation", "atlassian", "mcp"],
+  "skills": "./skills/",
+  "mcp": "./.mcp.json"
+}
