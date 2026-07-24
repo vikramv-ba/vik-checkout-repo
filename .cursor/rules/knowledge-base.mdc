@@ -1,0 +1,19 @@
+---
+description: Auto-attach when working with Squad Pulse knowledge base files
+globs: knowledge/**
+alwaysApply: false
+---
+
+# Knowledge base context
+
+Files in `knowledge/` are authoritative reference material for Squad Pulse.
+
+When editing or reading these files:
+
+- Preserve existing ID schemes (GL-*, AST-*, etc.) when adding entries.
+- Match the table-based markdown format used in existing files.
+- Keep canonical naming aligned with `knowledge/glossary/checkout_glossary_overview.md`.
+- Note the document owner, version, and last updated date in new knowledge files.
+- Cross-reference related assets, domains, stakeholders, and business rules where relevant.
+
+When answering user questions using these files, ground system touchpoints and dependencies in listed assets and their complexity ratings.
